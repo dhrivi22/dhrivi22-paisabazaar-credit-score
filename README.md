@@ -5,7 +5,6 @@ Exploratory data analysis and machine learning to classify a customer's credit s
 ## Problem Statement
 Paisabazaar helps customers find loans and credit cards, so it needs to judge creditworthiness. This project studies what affects credit scores and builds a model to predict them, to support loan approval and risk management.
 
-> The project is titled "Banking Fraud Analysis", but the data has no fraud label. The work follows the business context: credit score classification.
 
 ## Dataset
 - 100,000 rows and 28 columns
